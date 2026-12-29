@@ -1,4 +1,11 @@
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/images/abertura-celular.svg">
+  <img src="docs/images/abertura.svg" width="100%" alt="Uma fênix de asas abertas formada por 21 penas, uma por tabela do banco, com 173 pontos, um por coluna.">
+</picture>
+
 # Projeto Phoenix 3.0
+
+**[Ver a página do projeto](https://thiago-code-lab.github.io/projeto-phoenix/)**
 
 Aplicacao desktop local-first para gestao pessoal completa, baseada em PyQt6 + SQLAlchemy + SQLite.
 
