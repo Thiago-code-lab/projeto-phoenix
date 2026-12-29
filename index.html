@@ -1,16 +1,83 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="refresh" content="0; url=./docs/">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Phoenix 2.0</title>
-  <script>
-    window.location.replace("./docs/");
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffc61a">
+<title>Projeto Phoenix, por Thiago Cardoso</title>
+<meta name="description" content="Um aplicativo de desktop que junta metas, hábitos, finanças, leitura, saúde e projetos. Os dados ficam só no seu computador.">
+<link rel="canonical" href="https://thiago-code-lab.github.io/projeto-phoenix/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://thiago-code-lab.github.io/projeto-phoenix/">
+<meta property="og:title" content="Projeto Phoenix">
+<meta property="og:description" content="Um aplicativo de desktop que junta metas, hábitos, finanças, leitura, saúde e projetos. Os dados ficam só no seu computador.">
+<meta property="og:image" content="https://thiago-code-lab.github.io/thiago-720.jpg">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/projeto.css">
 </head>
 <body>
-  <p>Redirecionando para a landing page do Phoenix 2.0...</p>
-  <p>Se isso nao acontecer automaticamente, acesse <a href="./docs/">./docs/</a>.</p>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<main id="conteudo">
+<div class="hero"><div class="wrap">
+<nav aria-label="Navegação principal"><a href="/">Thiago Cardoso</a><a href="#rodar">Rodar</a><a href="#projetos">Outros projetos</a><a href="https://github.com/Thiago-code-lab/projeto-phoenix">GitHub</a></nav>
+<h1>Projeto Phoenix</h1>
+<p class="lead">Um aplicativo de desktop que junta metas, hábitos, finanças, leitura, saúde e projetos. Os dados ficam só no seu computador.</p>
+<div class="actions"><a class="btn" href="https://github.com/Thiago-code-lab/projeto-phoenix">Ver o código</a><a class="btn btn-line" href="#rodar">Rodar o projeto</a></div>
+<picture><source media="(max-width: 640px)" srcset="docs/images/abertura-pagina-celular.svg" width="640" height="488"><img src="docs/images/abertura-pagina.svg" width="1200" height="666" alt="Uma fênix de asas abertas formada por 21 penas, uma por tabela do banco, com 173 pontos, um por coluna."></picture>
+<p class="caption">Cada pena é uma das 21 tabelas do banco, e cada ponto é uma coluna.</p>
+</div></div>
+<section class="how"><div class="wrap">
+<h2>14 telas, um banco só</h2>
+<p>Todas as telas usam o mesmo arquivo SQLite, guardado no seu computador.</p>
+<picture><source media="(max-width: 640px)" srcset="docs/images/telas-pagina-celular.svg" width="640" height="572"><img src="docs/images/telas-pagina.svg" width="1200" height="493" alt="As 14 telas do aplicativo usam o mesmo banco SQLite, que tem 21 tabelas." loading=lazy></picture>
+</div></section>
+<section id="rodar"><div class="wrap">
+<h2>Rodar no seu computador</h2>
+<p>Os comandos são para o PowerShell, no Windows.</p>
+<ol class="steps">
+<li>
+<h3>Baixe e instale</h3>
+<pre tabindex="0"><code>git clone https://github.com/Thiago-code-lab/projeto-phoenix.git
+cd projeto-phoenix
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt</code></pre>
+</li>
+<li>
+<h3>Abra o aplicativo</h3>
+<pre tabindex="0"><code>python main.py</code></pre>
+</li>
+</ol>
+</div></section>
+<section class="facts"><div class="wrap">
+<h2>O que dá para fazer</h2>
+<p>Use Ctrl+1 a Ctrl+9 para trocar de tela.</p>
+<table><tbody>
+<tr><th scope="row">Metas</th><td>Dividir em etapas e ver o progresso</td></tr>
+<tr><th scope="row">Hábitos</th><td>Marcar o dia e acompanhar a sequência</td></tr>
+<tr><th scope="row">Finanças</th><td>Registrar transações e exportar</td></tr>
+<tr><th scope="row">Projetos</th><td>Organizar tarefas em Kanban ou lista</td></tr>
+<tr><th scope="row">Foco</th><td>Usar o Pomodoro com histórico</td></tr>
+<tr><th scope="row">Diário</th><td>Escrever com tags e salvamento automático</td></tr>
+</tbody></table>
+<ul class="stack" aria-label="Tecnologias"><li>Python</li><li>PyQt6</li><li>SQLAlchemy</li><li>SQLite</li><li>PyQtGraph</li><li>Matplotlib</li><li>ReportLab</li><li>pytest</li></ul>
+
+</div></section>
+<section class="others" id="projetos"><div class="wrap">
+<h2>Outros projetos</h2>
+<ul>
+<li><h3><a href="https://thiago-code-lab.github.io/aws-streaming-fraud-detection/">Detecção de fraudes na AWS</a></h3><p>Pipeline que dá uma pontuação de risco a cada transação, com regras explicáveis</p></li>
+<li><h3><a href="https://thiago-code-lab.github.io/data-engineering-netflix/">Pipeline ETL Netflix</a></h3><p>Lê, limpa e grava 8.807 títulos no PostgreSQL</p></li>
+<li><h3><a href="https://thiago-code-lab.github.io/Dashboards-Tour4Friends/projeto/">T4F Performance</a></h3><p>Painel de BI para uma agência que leva viajantes a Santiago de Compostela</p></li>
+<li><h3><a href="https://thiago-code-lab.github.io/tour4friends-datalake/">Tour4Friends Data Lake</a></h3><p>Reservas de turismo em camadas Bronze, Silver e Gold</p></li>
+</ul>
+</div></section>
+</main>
+<footer><div class="wrap">
+<strong>Thiago Cardoso</strong>
+<div class="actions"><a class="btn" href="/">Ver o portfólio</a><a class="btn btn-line" href="https://www.linkedin.com/in/analyticsthiagocardoso/">LinkedIn</a></div>
+</div></footer>
 </body>
 </html>
